@@ -2,7 +2,7 @@ Welcome to my 1DV607 wiki!
 # Workshops
 ## My WS2
 * [Class diagram](Class diagram)
-* [Database design(Database design)
+* [Database design](Database design)
 * [Peer review 1](Peer review on my WS1 by ?)
 * [Peer review 2](Peer review on my WS1 by ?) 
 
