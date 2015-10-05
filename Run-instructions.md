@@ -8,6 +8,6 @@
 5.	Run 1DV607_WS2.exe
 
 
-*Ref1:  http://coursepress.lnu.se/kurs/databasteknik/files/2014/01/Det-lokala-n%C3%A4tverk.pdf
-*Ref 2:  https://coursepress.lnu.se/info/manual/vpn-200/
+-Ref1:  http://coursepress.lnu.se/kurs/databasteknik/files/2014/01/Det-lokala-n%C3%A4tverk.pdf
+-Ref 2:  https://coursepress.lnu.se/info/manual/vpn-200/
 
