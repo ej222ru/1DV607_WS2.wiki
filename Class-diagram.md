@@ -1,2 +1,2 @@
 
-![WS1 - Domain model](https://github.com/ej222ru/1DV407/blob/master/1DV407_WS1.PNG)
+![WS2 - Class diagram](https://github.com/ej222ru/1DV607_WS2/blob/master/DOC/Class%20diagram.docx)
