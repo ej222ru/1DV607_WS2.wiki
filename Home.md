@@ -5,6 +5,8 @@ Welcome to my 1DV607 wiki!
 * [Database design](Database design)
 * [Create member sequence diagram](Seq1)
 * [Show member sequence diagram](Seq2)
+* [Run instructions](Run instructions)
+
 * [Peer review 1](Peer review on my WS1 by ?)
 * [Peer review 2](Peer review on my WS1 by ?) 
 
