@@ -1,5 +1,12 @@
-# General comments
-An easy to understand overall view of the domain. The main objects are defined. Is it your idea that Person, Member and Secretary are different objects or are Member and Secretary roles/attributes of a Person?  If so maybe they should be drawn with another symbol. I would have preferred having an object authentication because that is what you are likely to end up with later when implementing authentication. The actor/activity view of member doesn’t add that much. If you add “List” in the connection between Member and Event and replace “Provide-information-about” with “Register, Remove, change” in the Member-Boat connection you have achieved the same information. 
+# 1DV607 Workshop2,  Instructions
 
-All in all, a good start to the process and in my opinion fulfills the criteria for a grade 2.
-Erland Jönsson
+1.	Install VPN to LNU if you don’t already have that *1) 
+2.	Open a VPN connection to FALKEN  *2)
+3.	Download the 1DV607_WS2.exe and 1DV607_WS2.exe.config to a folder on your computer
+4.	Open a command window and go to the folder you downloaded the files 
+5.	Run 1DV607_WS2.exe
+
+
+Ref1:  http://coursepress.lnu.se/kurs/databasteknik/files/2014/01/Det-lokala-n%C3%A4tverk.pdf
+Ref 2:  https://coursepress.lnu.se/info/manual/vpn-200/
+
