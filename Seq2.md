@@ -1,1 +1,1 @@
-![Class diagram](https://github.com/ej222ru/1DV607_WS2/blob/master/DOC/Class%20diagram.PNG)
+![Show member sequence diagram](https://github.com/ej222ru/1DV607_WS2/blob/master/DOC/Show%20member%20info.png)
