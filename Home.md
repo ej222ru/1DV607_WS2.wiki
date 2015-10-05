@@ -2,7 +2,7 @@ Welcome to my 1DV607 wiki!
 # Workshops
 ## My WS2
 * [Class diagram](Class diagram)
-* [Class description](Class diagram)
+* [Class description, raw format, click to open](https://github.com/ej222ru/1DV607_WS2/blob/master/DOC/Design.docx)
 * [Database design](Database design)
 * [Create member sequence diagram](Seq1)
 * [Show member sequence diagram](Seq2)
