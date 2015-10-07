@@ -2,8 +2,7 @@
 
 1.	Install VPN to LNU if you don’t already have that *1) 
 2.	Open a VPN connection to FALKEN  *2)
-3.	Download the 1DV607_WS2.exe and 1DV607_WS2.exe.config to a folder on your computer 
-(https://github.com/ej222ru/1DV607_WS2_Installation)
+3.	Download zip or clone in desktop the 1DV607_WS2.exe and 1DV607_WS2.exe.config to a folder on your computer (https://github.com/ej222ru/1DV607_WS2_Installation)
 4.	Open a command window and go to the folder you downloaded the files 
 5.	Run 1DV607_WS2.exe
 
