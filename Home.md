@@ -9,7 +9,7 @@ Welcome to my 1DV607 wiki!
 * [Run instructions](Run instructions)
 
 * [Peer review on my WS1 by Adam Österlund et al](https://github.com/ej222ru/1DV607_WS2/blob/master/DOC/Workshop2peerreviewrealdeal2.pdf)
-* [Peer review on my WS1 by Sverker Söderlund]() 
+* [Peer review on my WS1 by Sverker Söderlund](https://github.com/ej222ru/1DV607_WS2/blob/master/DOC/ReviewFromss222ck.pdf) 
 
 ## WS others 2
 * [My Peer Review of ?2] () 
