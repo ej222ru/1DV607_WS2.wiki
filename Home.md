@@ -13,4 +13,4 @@ Welcome to my 1DV607 wiki!
 
 ## WS others 2
 * [Peer review of Sonny Kjellberg et al] (https://github.com/ej222ru/1DV607_WS2/blob/master/DOC/Peer%20review%20for%20Sonny%20Kjellberg%20sk222sw%20et%20al.pdf) 
-* [Docs, ?2]()
+* [Peer review of John Herrlin and Rasmus Sjöström]()
