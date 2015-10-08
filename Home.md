@@ -12,5 +12,5 @@ Welcome to my 1DV607 wiki!
 * [Peer review on my WS1 by Sverker Söderlund](https://github.com/ej222ru/1DV607_WS2/blob/master/DOC/ReviewFromss222ck.pdf) 
 
 ## WS others 2
-* [My Peer Review of ?2] () 
+* [Peer review of Sonny Kjellberg et al] (https://github.com/ej222ru/1DV607_WS2/blob/master/DOC/Peer%20review%20for%20Sonny%20Kjellberg%20sk222sw%20et%20al.pdf) 
 * [Docs, ?2]()
