@@ -8,7 +8,7 @@ Welcome to my 1DV607 wiki!
 * [Show member sequence diagram](Seq2)
 * [Run instructions](Run instructions)
 
-* [Peer review on my WS1 by Adam Österlund et al]()
+* [Peer review on my WS1 by Adam Österlund et al](https://github.com/ej222ru/1DV607_WS2/blob/master/DOC/Workshop2peerreviewrealdeal2.pdf)
 * [Peer review on my WS1 by Sverker Söderlund]() 
 
 ## WS others 2
