@@ -8,8 +8,8 @@ Welcome to my 1DV607 wiki!
 * [Show member sequence diagram](Seq2)
 * [Run instructions](Run instructions)
 
-* [Peer review on my WS1 by Adam Österlund et al](https://github.com/ej222ru/1DV607_WS2/blob/master/DOC/Workshop2peerreviewrealdeal2.pdf)
-* [Peer review on my WS1 by Sverker Söderlund](https://github.com/ej222ru/1DV607_WS2/blob/master/DOC/ReviewFromss222ck.pdf) 
+* [Peer review on my WS2 by Adam Österlund et al](https://github.com/ej222ru/1DV607_WS2/blob/master/DOC/Workshop2peerreviewrealdeal2.pdf)
+* [Peer review on my WS2 by Sverker Söderlund](https://github.com/ej222ru/1DV607_WS2/blob/master/DOC/ReviewFromss222ck.pdf) 
 
 ## WS2 others
 * [Peer review of Sonny Kjellberg et al] (https://github.com/ej222ru/1DV607_WS2/blob/master/DOC/Peer%20review%20for%20Sonny%20Kjellberg%20sk222sw%20et%20al.pdf) 
