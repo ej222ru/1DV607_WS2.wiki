@@ -17,6 +17,7 @@ Welcome to my 1DV607 wiki!
 ## Updates after peer review
 * Renamed all methods according to Pascal Casing
 * Replaced associations using DB key MemberId with SSN
+* Removed hidden dependency between controller-view
 
 
 ## WS2 others
