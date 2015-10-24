@@ -3,6 +3,7 @@ Welcome to my 1DV607 Workshop 2 wiki!
 *** Latest news**
 * Replaced object connections using id's and replaced it with object relations
 * Updated class diagram
+*** Latest news**
 
 * [Run instructions](Run instructions)
 
